@@ -4,8 +4,6 @@ Full-stack blog platform where users can register, log in, create and manage the
 
 **[Live demo](https://post-it-orcin.vercel.app)**
 
-![PostIT home page](docs/home.png)
-
 ## Features
 
 - User registration and login with JWT authentication
